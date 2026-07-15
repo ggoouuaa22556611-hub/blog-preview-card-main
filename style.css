@@ -1,0 +1,86 @@
+*{
+    font-family: figtree, sans-serif;
+} 
+
+body {
+    background-color: hsl(47, 88%, 63%);
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    gap: 12px;
+    padding: 16px;
+    background-color: hsl(0, 0%, 100%);
+    border: 1px solid hsl(0, 0%, 42%);
+    border-radius: 16px;
+    box-shadow: 10px 10px 0px hsl(0, 0%, 7%);
+}
+.card-img1 {
+    border-radius: 10px;
+}
+.card-span1 {
+    background-color: hsl(47, 88%, 63%);
+    border-radius: 2px;
+    align-self: flex-start;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 5px;
+}
+.card-p1 {
+    font-weight: 500;
+    margin: 0;
+}
+.card-h2 {
+    transition: .3s;
+    cursor: pointer;
+    margin: 0;
+}
+.card-h2:hover {
+    color:hsl(47, 88%, 63%) ;
+}
+.card-p2 {
+    color: hsl(0, 0%, 42%);
+    margin: 0;
+    font-weight: 500;
+}
+.card-Greg {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+.greg-img {
+    width: 32px;
+    height: 32px;
+}
+.greg-span {
+    font-weight: 700;
+}
+.attribution {
+    background-color: hsl(0, 0%, 100%);
+    padding: 16px;
+    border-radius: 16px;
+    border: 1px solid hsl(0, 0%, 42%);  
+    width: 320px;
+    font-size: 16px;
+    font-weight: 700;  
+    text-align: center;
+    box-shadow: 10px 10px 0px hsl(0, 0%, 7%);
+
+}
+.attribution-p a {
+    text-decoration: none;
+    transition: .3s;
+    color: hsl(0, 0%, 42%);
+}
+.attribution-p a:hover {
+    color:hsl(47, 88%, 63%) ;
+}
