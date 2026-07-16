@@ -84,3 +84,18 @@ body {
 .attribution-p a:hover {
     color:hsl(47, 88%, 63%) ;
 }
+@media screen and (max-width:650px) {
+
+    .card {
+        width:70%;
+        height: 70%;
+        font-size: 70%;
+
+    }
+    .attribution {
+        width: 70%;
+        font-size: 70%;
+        height: 70%;
+
+    }
+}
